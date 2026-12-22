@@ -1,0 +1,22 @@
+{
+  "name": "pizza-hut-automation",
+  "version": "1.0.0",
+  "description": "Playwright QA automation for Pizza Hut Pakistan (Part A & Part B)",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:desktop": "npx playwright test --project=desktop-chromium --headed",
+    "test:mobile": "npx playwright test --project=mobile-chromium --headed",
+    "test:auth": "npx playwright test --project=setup --headed",
+    "test:final": "FINAL_REPORT=1 npx playwright test --retries=0",
+    "report": "npx playwright show-report"
+  },
+  "keywords": ["playwright", "qa", "automation", "pizza-hut"],
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  }
+}
