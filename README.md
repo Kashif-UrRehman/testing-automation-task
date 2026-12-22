@@ -2,7 +2,6 @@
 
 End-to-end tests for **Pizza Hut Pakistan**, <https://www.pizzahutpakistan.com>.
 
-- [ISSUES.md](ISSUES.md): UI issues found, with screenshots
 - [TASKS.md](TASKS.md): the assessment's requirements and where each one is met
 - `report/`: HTML report from the last full run (`npm run test:final`)
 
